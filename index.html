@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAISC | Bristol Artificial Intelligence Safety Centre</title>
+    <meta name="description" content="Bristol Artificial Intelligence Safety Centre (BAISC) - A community of researchers and students working to ensure AI benefits humanity.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><img src="logo.png" alt="BAISC"></a>
+            <ul class="nav-links">
+                <li><a href="#landing">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#get-involved">Get Involved</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Landing Section -->
+    <header id="landing" class="hero">
+        <div class="hero-content">
+            <h1>We're a community of University of Bristol students working to reduce <span class="highlight"> risk from advanced AI</span></h1>
+            <p class="hero-description">
+                The Bristol Artificial Intelligence Safety Centre (BAISC) brings together students and the University of Bristol
+                to study AI alignment, safety, and governance. We believe ensuring AI benefits humanity is one of the most
+                important challenges of our time and provide an engaging community, rich network and relevant opportunities for YOU to make positive contributions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#get-involved" class="btn btn-primary">Get Involved</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Us</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            We are part of the Effective Altruism community in Bristol, focused specifically on
+                            understanding and mitigating risks from transformative AI systems.
+                        </p>
+                        <p>
+                            Our group includes researchers, engineers, students, and professionals who meet regularly
+                            to discuss technical AI safety research, governance strategies, and career paths in the field.
+                            We welcome anyone interested in these topics, from complete beginners to experienced researchers.
+                        </p>
+                    </div>
+                    <ul class="about-list">
+                        <li>
+                            <span class="number">01</span>
+                            <div>
+                                <h3>Research Discussion</h3>
+                                <p>Weekly reading groups on AI alignment papers and technical safety work</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="number">02</span>
+                            <div>
+                                <h3>Community Building</h3>
+                                <p>Regular socials and networking events for the Bristol AI safety community</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="number">03</span>
+                            <div>
+                                <h3>Career Support</h3>
+                                <p>Guidance for those pursuing careers in AI safety research or policy</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Research Areas -->
+                <div class="research-areas">
+                    <h3>Research Areas</h3>
+                    <div class="focus-grid">
+                        <div class="focus-card">
+                            <h4>Alignment</h4>
+                            <p>
+                                Research into ensuring AI systems pursue goals that are beneficial to humanity,
+                                including value learning, reward modeling, and scalable oversight.
+                            </p>
+                        </div>
+                        <div class="focus-card">
+                            <h4>Interpretability</h4>
+                            <p>
+                                Understanding the internal workings of neural networks to predict and verify
+                                their behavior, enabling safer deployment of AI systems.
+                            </p>
+                        </div>
+                        <div class="focus-card">
+                            <h4>Governance</h4>
+                            <p>
+                                Policy frameworks and institutional mechanisms for responsible AI development,
+                                including international coordination and compute governance.
+                            </p>
+                        </div>
+                        <div class="focus-card">
+                            <h4>Robustness</h4>
+                            <p>
+                                Building AI systems that behave reliably under distribution shift, adversarial
+                                inputs, and novel situations outside their training data.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section with Calendar -->
+        <section id="events" class="section section-alt">
+            <div class="container">
+                <h2>Events</h2>
+                <p class="section-intro">
+                    Join us for reading groups, workshops, and community meetups. Click on a date to see event details.
+                </p>
+
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <button class="calendar-nav" id="prev-month">&larr;</button>
+                        <h3 id="calendar-month-year"></h3>
+                        <button class="calendar-nav" id="next-month">&rarr;</button>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-day-header">Sun</div>
+                        <div class="calendar-day-header">Mon</div>
+                        <div class="calendar-day-header">Tue</div>
+                        <div class="calendar-day-header">Wed</div>
+                        <div class="calendar-day-header">Thu</div>
+                        <div class="calendar-day-header">Fri</div>
+                        <div class="calendar-day-header">Sat</div>
+                    </div>
+                    <div class="calendar-days" id="calendar-days">
+                        <!-- Days will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="upcoming-events">
+                    <h3>Upcoming Events</h3>
+                    <div class="events-list" id="upcoming-events-list">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Get Involved Section -->
+        <section id="get-involved" class="section">
+            <div class="container">
+                <h2>How to Get Involved</h2>
+                <p class="section-intro">
+                    AI Safety offers a rare chance to work at the cutting edge of a rapidly advancing technology while directly contributing to the well-being of society. As a relatively new and fast-growing field, it’s full of open questions, low-hanging research opportunities, and meaningful projects. Whether you're interested in technical research, policy, or ethical frameworks, AI Safety provides a high-impact path where motivated students can make real contributions early in their careers.
+                </p>
+
+                <div class="involvement-grid">
+                    <div class="involvement-card">
+                        <span class="involvement-number">01</span>
+                        <h3>Attend an Event</h3>
+                        <p>
+                            Join one of our weekly reading groups or monthly socials. No prior experience needed—just curiosity about AI safety.
+                        </p>
+                        <a href="#events" class="btn btn-secondary">View Calendar</a>
+                    </div>
+                    <div class="involvement-card">
+                        <span class="involvement-number">02</span>
+                        <h3>Join Our Community</h3>
+                        <p>
+                            Connect with us on Discord to stay updated, ask questions, and meet others interested in AI safety.
+                        </p>
+                        <a href="#" class="btn btn-secondary">Join Discord</a>
+                    </div>
+                    <div class="involvement-card">
+                        <span class="involvement-number">03</span>
+                        <h3>Take a Course</h3>
+                        <p>
+                            Enroll in our AI Safety Fundamentals course—an 8-week program covering core concepts in alignment and governance.
+                        </p>
+                        <a href="https://aisafetyfundamentals.com/" target="_blank" rel="noopener" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="involvement-card">
+                        <span class="involvement-number">04</span>
+                        <h3>Subscribe</h3>
+                        <p>
+                            Get updates on events, opportunities, and AI safety news delivered to your inbox.
+                        </p>
+                        <form class="inline-subscribe" onsubmit="handleSubmit(event)">
+                            <input type="email" placeholder="your@email.com" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contact-section">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-links">
+                        <a href="mailto:contact@baisc.org" class="contact-link">
+                            <span class="contact-label">Email</span>
+                            <span>contact@baisc.org</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <span class="contact-label">Discord</span>
+                            <span>Join our server</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <span class="contact-label">Twitter</span>
+                            <span>@BAISC_Bristol</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div class="resources-section">
+                    <h3>Resources</h3>
+                    <div class="resources-grid">
+                        <a href="https://www.alignmentforum.org/" target="_blank" rel="noopener" class="resource-link">
+                            <h4>Alignment Forum <span class="arrow">&rarr;</span></h4>
+                            <p>The central hub for AI alignment research and discussion</p>
+                        </a>
+                        <a href="https://80000hours.org/problem-profiles/artificial-intelligence/" target="_blank" rel="noopener" class="resource-link">
+                            <h4>80,000 Hours <span class="arrow">&rarr;</span></h4>
+                            <p>Career guide for working on AI safety</p>
+                        </a>
+                        <a href="https://aisafetyfundamentals.com/" target="_blank" rel="noopener" class="resource-link">
+                            <h4>AI Safety Fundamentals <span class="arrow">&rarr;</span></h4>
+                            <p>Introductory courses on alignment and governance</p>
+                        </a>
+                        <a href="https://www.effectivealtruism.org/" target="_blank" rel="noopener" class="resource-link">
+                            <h4>Effective Altruism <span class="arrow">&rarr;</span></h4>
+                            <p>Using evidence and reason to do the most good</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="BAISC">
+                    <p>Bristol Artificial Intelligence Safety Centre<br>Part of EA Bristol</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#landing">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#get-involved">Get Involved</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="https://www.effectivealtruism.org/" target="_blank" rel="noopener">EA Global</a></li>
+                        <li><a href="https://forum.effectivealtruism.org/" target="_blank" rel="noopener">EA Forum</a></li>
+                        <li><a href="https://www.alignmentforum.org/" target="_blank" rel="noopener">Alignment Forum</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bristol Artificial Intelligence Safety Centre</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
