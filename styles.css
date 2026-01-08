@@ -392,218 +392,6 @@ ul, ol {
     line-height: 1.7;
 }
 
-/* Calendar Styles */
-.calendar-container {
-    background: var(--bg-color);
-    border: 1px solid var(--border-color);
-    padding: 2rem;
-    margin-bottom: 3rem;
-}
-
-.calendar-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 2rem;
-}
-
-.calendar-header h3 {
-    font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: 1.25rem;
-}
-
-.calendar-nav {
-    background: none;
-    border: 1px solid var(--border-color);
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: var(--transition);
-}
-
-.calendar-nav:hover {
-    border-color: var(--primary-color);
-    color: var(--primary-color);
-}
-
-.calendar-grid {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 1px;
-    background: var(--border-color);
-    border: 1px solid var(--border-color);
-    margin-bottom: 1px;
-}
-
-.calendar-day-header {
-    background: var(--bg-cream);
-    padding: 0.75rem;
-    text-align: center;
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
-
-.calendar-days {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 1px;
-    background: var(--border-color);
-    border: 1px solid var(--border-color);
-    border-top: none;
-}
-
-.calendar-day {
-    background: var(--bg-color);
-    padding: 1rem;
-    min-height: 80px;
-    position: relative;
-    transition: var(--transition);
-}
-
-.calendar-day:hover {
-    background: var(--bg-cream);
-}
-
-.calendar-day.other-month {
-    background: var(--bg-cream);
-    color: var(--text-muted);
-}
-
-.calendar-day.today {
-    background: rgba(177, 38, 49, 0.05);
-}
-
-.calendar-day.today .day-number {
-    color: var(--primary-color);
-    font-weight: 600;
-}
-
-.calendar-day.has-event {
-    cursor: pointer;
-}
-
-.calendar-day.has-event:hover {
-    background: rgba(177, 38, 49, 0.1);
-}
-
-.day-number {
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    margin-bottom: 0.5rem;
-}
-
-.event-dot {
-    width: 8px;
-    height: 8px;
-    background: var(--primary-color);
-    border-radius: 50%;
-    position: absolute;
-    bottom: 0.75rem;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-.event-indicator {
-    font-size: 0.75rem;
-    color: var(--primary-color);
-    font-family: var(--font-sans);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-/* Upcoming Events */
-.upcoming-events h3 {
-    font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: 1.5rem;
-    margin-bottom: 1.5rem;
-}
-
-.events-list {
-    display: flex;
-    flex-direction: column;
-}
-
-.event-card {
-    display: grid;
-    grid-template-columns: 120px 1fr auto;
-    gap: 2rem;
-    padding: 1.5rem 0;
-    border-bottom: 1px solid var(--border-color);
-    align-items: center;
-    transition: var(--transition);
-}
-
-.event-card:first-child {
-    border-top: 1px solid var(--border-color);
-}
-
-.event-card:hover {
-    background: rgba(177, 38, 49, 0.02);
-    padding-left: 1rem;
-    padding-right: 1rem;
-    margin-left: -1rem;
-    margin-right: -1rem;
-}
-
-.event-date {
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    color: var(--text-muted);
-}
-
-.event-date .date-day {
-    font-size: 1.5rem;
-    color: var(--primary-color);
-    font-weight: 500;
-    display: block;
-}
-
-.event-date .date-month {
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-size: 0.8rem;
-}
-
-.event-info h4 {
-    font-family: var(--font-serif);
-    font-weight: 400;
-    font-size: 1.1rem;
-    margin-bottom: 0.25rem;
-}
-
-.event-info p {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    margin-bottom: 0.5rem;
-}
-
-.event-tags-small {
-    display: flex;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-}
-
-.tag-small {
-    font-family: var(--font-sans);
-    font-size: 0.7rem;
-    padding: 0.2rem 0.5rem;
-    background: rgba(177, 38, 49, 0.1);
-    color: var(--primary-color);
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-}
-
-.event-card .btn {
-    padding: 0.6rem 1.25rem;
-    font-size: 0.85rem;
-}
-
 /* Involvement Section */
 .involvement-grid {
     display: grid;
@@ -1032,6 +820,110 @@ ul, ol {
     color: var(--primary-color);
 }
 
+/* ==================== */
+/* Reading Group Pages  */
+/* ==================== */
+
+.page-header {
+    padding: 8rem 2rem 3rem;
+}
+
+.page-header > .container {
+    background: var(--bg-color);
+    padding: 3rem;
+    border: 1px solid var(--border-color);
+}
+
+.page-header h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+}
+
+.page-description {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+.page-content {
+    padding: 4rem 2rem;
+}
+
+.page-content > .container {
+    background: var(--bg-color);
+    padding: 3rem;
+    border: 1px solid var(--border-color);
+}
+
+.content-section {
+    margin-bottom: 3rem;
+}
+
+.content-section:last-child {
+    margin-bottom: 0;
+}
+
+.content-section h2 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.content-section p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+.content-section p:last-child {
+    margin-bottom: 0;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-list li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.feature-list li:first-child {
+    border-top: 1px solid var(--border-color);
+}
+
+.feature-list li::before {
+    content: "\2022";
+    color: var(--primary-color);
+    font-weight: bold;
+    display: inline-block;
+    width: 1.5rem;
+}
+
+/* Notion Embed */
+.notion-embed {
+    margin: 1.5rem 0;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.notion-embed iframe {
+    display: block;
+    width: 100%;
+    min-height: 600px;
+}
+
 /* Footer */
 .footer {
     padding: 4rem 2rem 2rem;
@@ -1045,8 +937,8 @@ ul, ol {
 
 .footer-content {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 4rem;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
     margin-bottom: 3rem;
 }
 
@@ -1129,20 +1021,20 @@ ul, ol {
         grid-template-columns: 1fr;
         gap: 2rem;
     }
-
-    .event-card {
-        grid-template-columns: 80px 1fr;
-        gap: 1rem;
-    }
-
-    .event-card .btn {
-        display: none;
-    }
 }
 
 @media (max-width: 768px) {
     body {
         font-size: 16px;
+    }
+
+    /* Navbar */
+    .nav-container {
+        padding: 1rem 1.5rem;
+    }
+
+    .logo img {
+        height: 56px;
     }
 
     .nav-links {
@@ -1178,43 +1070,114 @@ ul, ol {
         transform: rotate(-45deg) translate(5px, -5px);
     }
 
+    /* Hero */
     .hero {
-        padding: 7rem 1.5rem 4rem;
+        padding: 6rem 1rem 3rem;
         min-height: auto;
     }
 
-    .hero h1 {
-        font-size: 2rem;
+    .hero-content {
+        padding: 2rem 1.5rem;
     }
 
+    .hero h1 {
+        font-size: 1.75rem;
+        line-height: 1.4;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Sections */
     .section {
-        padding: 4rem 0;
+        padding: 3rem 1rem;
+    }
+
+    .section > .container {
+        padding: 2rem 1.5rem;
     }
 
     .section h2 {
-        font-size: 1.75rem;
+        font-size: 1.5rem;
+    }
+
+    .section-intro {
+        font-size: 1rem;
+        margin-bottom: 2rem;
     }
 
     .container {
-        padding: 0 1.5rem;
+        padding: 0 1rem;
     }
 
-    .calendar-day {
-        padding: 0.5rem;
-        min-height: 60px;
+    /* About section */
+    .about-text p:first-of-type {
+        font-size: 1.05rem;
     }
 
-    .day-number {
-        font-size: 0.8rem;
+    .about-list li {
+        padding: 1rem 0;
     }
 
-    .event-indicator {
-        display: none;
+    .about-list .number {
+        font-size: 1.1rem;
+        min-width: 1.75rem;
     }
 
-    .event-logistics {
-        flex-direction: column;
-        gap: 1.5rem;
+    .about-list h3 {
+        font-size: 1rem;
+    }
+
+    /* Research areas */
+    .research-areas {
+        margin-top: 2.5rem;
+        padding-top: 2.5rem;
+    }
+
+    .research-areas h3 {
+        font-size: 1.25rem;
+    }
+
+    .focus-card {
+        padding: 1.5rem;
+    }
+
+    .focus-card h4 {
+        font-size: 1.1rem;
+    }
+
+    /* Involvement section */
+    .involvement-card {
+        padding: 1.5rem;
+    }
+
+    .involvement-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .involvement-number {
+        font-size: 1.5rem;
+    }
+
+    /* Contact section */
+    .contact-section {
+        padding-top: 1.5rem;
+    }
+
+    .contact-section h3 {
+        font-size: 1.25rem;
     }
 
     .contact-links {
@@ -1224,10 +1187,152 @@ ul, ol {
 
     .contact-link {
         min-width: auto;
+        padding: 1.25rem 1.5rem;
     }
 
+    /* Resources section */
+    .resources-section {
+        padding-top: 1.5rem;
+    }
+
+    .resources-section h3 {
+        font-size: 1.25rem;
+    }
+
+    .resource-link {
+        padding: 1.25rem;
+    }
+
+    .resource-link h4 {
+        font-size: 1rem;
+    }
+
+    /* Subscribe form */
     .inline-subscribe {
         flex-direction: column;
+    }
+
+    .inline-subscribe input {
+        padding: 0.875rem 1rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 3rem 1rem 2rem;
+    }
+
+    .footer > .container {
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .footer-brand img {
+        height: 28px;
+    }
+
+    .footer-brand p {
+        font-size: 0.9rem;
+    }
+
+    .footer-links h4 {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .footer-links a {
+        font-size: 0.9rem;
+    }
+
+    .footer-bottom p {
+        font-size: 0.8rem;
+    }
+
+    /* Event pages */
+    .event-header {
+        padding: 6rem 1rem 2rem;
+    }
+
+    .event-header > .container {
+        padding: 2rem 1.5rem;
+    }
+
+    .event-title {
+        font-size: 1.5rem;
+    }
+
+    .event-logistics {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .event-content {
+        padding: 2rem 1rem;
+    }
+
+    .event-content > .container {
+        padding: 2rem 1.5rem;
+    }
+
+    /* Reading group pages */
+    .page-header {
+        padding: 6rem 1rem 2rem;
+    }
+
+    .page-header > .container {
+        padding: 2rem 1.5rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .page-description {
+        font-size: 1rem;
+    }
+
+    .page-content {
+        padding: 2rem 1rem;
+    }
+
+    .page-content > .container {
+        padding: 2rem 1.5rem;
+    }
+
+    .content-section h2 {
+        font-size: 1.25rem;
+    }
+
+    .notion-embed iframe {
+        min-height: 400px;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content {
+        padding: 1.5rem 1rem;
+    }
+
+    .section > .container {
+        padding: 1.5rem 1rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .involvement-card,
+    .focus-card {
+        padding: 1.25rem;
     }
 }
 
