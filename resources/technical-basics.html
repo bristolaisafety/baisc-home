@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Basics of AI/ML | BAISC</title>
+    <meta name="description" content="Foundational concepts in artificial intelligence and machine learning.">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo"><img src="../logo.png" alt="BAISC"></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#landing">Home</a></li>
+                <li><a href="../reading-groups/intro.html">Intro Reading Group</a></li>
+                <li><a href="../reading-groups/technical.html">Technical Reading Group</a></li>
+                <li><a href="../reading-groups/policy.html">Policy Reading Group</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <a href="../index.html#get-started" class="back-link">&larr; Back to Get Started</a>
+            <h1>Technical Basics of AI/ML</h1>
+            <p class="page-description">
+                Foundational concepts in artificial intelligence and machine learning that underpin
+                modern AI systems and safety research.
+            </p>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <section class="content-section">
+                <h2>Machine Learning Fundamentals</h2>
+                <p>
+                    Understanding how machine learning systems work is essential for engaging with AI safety research.
+                </p>
+                <div class="link-preview-list">
+                    <a href="https://www.3blue1brown.com/topics/neural-networks" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Neural Networks - 3Blue1Brown <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Excellent visual introduction to neural networks and deep learning fundamentals.</p>
+                        <span class="link-preview-url">3blue1brown.com</span>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=aircAruvnKk" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">But what is a neural network? | Deep learning chapter 1 <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=IHZwWFHWa-w" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Gradient descent, how neural networks learn | Deep Learning Chapter 2 <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">A short introduction to machine learning <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://www.deeplearningbook.org/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Deep Learning Book <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Comprehensive textbook by Goodfellow, Bengio, and Courville - the standard reference.</p>
+                        <span class="link-preview-url">deeplearningbook.org</span>
+                    </a>
+                    <a href="https://course.fast.ai/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Fast.ai Course <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Practical deep learning for coders - learn by building real projects.</p>
+                        <span class="link-preview-url">fast.ai</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Large Language Models</h2>
+                <p>
+                    Modern AI systems like GPT and Claude are built on transformer architectures and trained on vast amounts of text.
+                </p>
+                <div class="link-preview-list">
+                    <a href="https://www.youtube.com/watch?v=zjkBMFhNj_g" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">[1hr Talk] Intro to Large Language Models <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://www.understandingai.org/p/large-language-models-explained-with" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Large language models, explained with a minimum of math and jargon <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://jalammar.github.io/illustrated-transformer/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">The Illustrated Transformer <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Visual guide to understanding transformer architecture, the foundation of modern LLMs.</p>
+                        <span class="link-preview-url">jalammar.github.io</span>
+                    </a>
+                    <a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Attention Is All You Need <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">The original transformer paper that revolutionized natural language processing.</p>
+                        <span class="link-preview-url">arxiv.org</span>
+                    </a>
+                    <a href="https://www.lesswrong.com/posts/pHPmMGEMYefk9jLeh/llm-basics-embedding-spaces-transformer-token-vectors" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">LLM Basics: Embedding Spaces <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Understanding how language models represent and process information.</p>
+                        <span class="link-preview-url">lesswrong.com</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Reinforcement Learning</h2>
+                <p>
+                    RL is crucial for understanding how AI systems learn from feedback, including RLHF used in modern chatbots.
+                </p>
+                <div class="link-preview-list">
+                    <a href="https://lilianweng.github.io/posts/2018-02-19-rl-overview/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">A (Long) Peek into Reinforcement Learning <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://spinningup.openai.com/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Spinning Up in Deep RL <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">OpenAI's introduction to deep reinforcement learning with code examples.</p>
+                        <span class="link-preview-url">openai.com</span>
+                    </a>
+                    <a href="https://huggingface.co/blog/rlhf" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">RLHF Explained <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">How Reinforcement Learning from Human Feedback works to align language models.</p>
+                        <span class="link-preview-url">huggingface.co</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Scaling & Compute</h2>
+                <p>
+                    Understanding how scale and compute drive AI progress.
+                </p>
+                <div class="link-preview-list">
+                    <a href="https://www.youtube.com/watch?v=qscouq3lo0s" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">Why and How of Scaling Large Language Models | Nicholas Joseph <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="https://cset.georgetown.edu/wp-content/uploads/AI-and-Compute-How-Much-Longer-Can-Computing-Power-Drive-Artificial-Intelligence-Progress.pdf" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">AI and Compute: How Much Longer Can Computing Power Drive AI Progress? <span class="arrow">&rarr;</span></div>
+                    </a>
+                    <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">The Bitter Lesson <span class="arrow">&rarr;</span></div>
+                    </a>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2>Programming & Tools</h2>
+                <p>
+                    Practical resources for getting hands-on experience with ML systems.
+                </p>
+                <div class="link-preview-list">
+                    <a href="https://pytorch.org/tutorials/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">PyTorch Tutorials <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Official tutorials for learning PyTorch, the most popular ML framework for research.</p>
+                        <span class="link-preview-url">pytorch.org</span>
+                    </a>
+                    <a href="https://arena3-chapter0-fundamentals.streamlit.app/" target="_blank" rel="noopener" class="link-preview">
+                        <div class="link-preview-title">ARENA Course <span class="arrow">&rarr;</span></div>
+                        <p class="link-preview-description">Alignment Research Engineer Accelerator - hands-on ML and alignment curriculum.</p>
+                        <span class="link-preview-url">streamlit.app</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../logo.png" alt="BAISC">
+                    <p>Bristol Artificial Intelligence Safety Centre<br>Part of EA Bristol</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="../index.html#landing">Home</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#get-involved">Get Involved</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Reading Groups</h4>
+                    <ul>
+                        <li><a href="../reading-groups/intro.html">Intro</a></li>
+                        <li><a href="../reading-groups/technical.html">Technical</a></li>
+                        <li><a href="../reading-groups/policy.html">Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="https://www.effectivealtruism.org/" target="_blank" rel="noopener">EA Global</a></li>
+                        <li><a href="https://forum.effectivealtruism.org/" target="_blank" rel="noopener">EA Forum</a></li>
+                        <li><a href="https://www.alignmentforum.org/" target="_blank" rel="noopener">Alignment Forum</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bristol Artificial Intelligence Safety Centre</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
